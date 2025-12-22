@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bashoo プライバシーポリシー</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #ffffff;
+            color: #000000;
+        }
+        h1 {
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #000000;
+            padding-bottom: 10px;
+        }
+        .update-date {
+            text-align: right;
+            font-size: 14px;
+            color: #666666;
+            margin-bottom: 30px;
+        }
+        .intro {
+            margin-bottom: 30px;
+            padding: 15px;
+            background-color: #f5f5f5;
+            border-left: 3px solid #000000;
+        }
+        h2 {
+            font-size: 18px;
+            margin-top: 30px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #cccccc;
+        }
+        ol {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .indent {
+            margin-left: 30px;
+            line-height: 1.6;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #cccccc;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #f5f5f5;
+            font-weight: bold;
+        }
+        .contact {
+            margin-top: 40px;
+            padding: 15px;
+            background-color: #f5f5f5;
+            border: 1px solid #cccccc;
+        }
+        .contact p {
+            margin: 8px 0;
+        }
+        .end {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #cccccc;
+        }
+    </style>
+</head>
+<body>
+    <h1>Bashoo プライバシーポリシー</h1>
+    
+    <div class="update-date">
+        最終更新日: 2025年12月22日
+    </div>
+    
+    <div class="intro">
+        <p>米田成寿（以下「当方」といいます）は、スマートフォンアプリケーション「Bashoo」（以下「本サービス」といいます）において、ユーザーの個人情報及びプライバシーの保護を重視し、本プライバシーポリシー（以下「本ポリシー」といいます）を定め、適切に取り扱います。</p>
+    </div>
+
+    <h2>第1条（個人情報の定義）</h2>
+    <p>本ポリシーにおける「個人情報」とは、個人情報保護法第2条第1項に定義される、生存する個人に関する情報であって、当該情報に含まれる氏名、生年月日その他の記述等により特定の個人を識別できるもの（他の情報と容易に照合することができ、それにより特定の個人を識別することができることとなるものを含みます）、または個人識別符号が含まれるものをいいます。</p>
+
+    <h2>第2条（収集する情報）</h2>
+    <p>当方は、本サービスの提供にあたり、以下の情報を収集します。</p>
+
+    <h3>1. ユーザーが提供する情報</h3>
+    <table>
+        <tr>
+            <th>項目</th>
+            <th>内容</th>
+            <th>収集目的</th>
+        </tr>
+        <tr>
+            <td>メールアドレス</td>
+            <td>アカウント登録時に入力、またはGoogle Sign-In、Apple Sign-In経由で取得</td>
+            <td>アカウント管理、認証、重要な通知の送信</td>
+        </tr>
+        <tr>
+            <td>ユーザー名</td>
+            <td>プロフィール設定時に入力</td>
+            <td>本サービス内での表示、ユーザー識別</td>
+        </tr>
+        <tr>
+            <td>プロフィール写真</td>
+            <td>ユーザーが任意でアップロード</td>
+            <td>本サービス内での表示</td>
+        </tr>
+        <tr>
+            <td>投稿コンテンツ</td>
+            <td>レビュー、Emotion、写真、コメント等</td>
+            <td>本サービスの主要機能提供</td>
+        </tr>
+    </table>
+
+    <h3>2. 自動的に収集される情報</h3>
+    <table>
+        <tr>
+            <th>項目</th>
+            <th>内容</th>
+            <th>収集目的</th>
+        </tr>
+        <tr>
+            <td>位置情報</td>
+            <td>投稿時の緯度・経度座標</td>
+            <td>位置情報に基づく投稿機能の提供、地図上での表示</td>
+        </tr>
+        <tr>
+            <td>デバイストークン</td>
+            <td>プッシュ通知用の端末識別子</td>
+            <td>プッシュ通知の送信</td>
+        </tr>
+        <tr>
+            <td>端末情報</td>
+            <td>OSバージョン、デバイスモデル</td>
+            <td>サービス品質の向上、不具合の調査</td>
+        </tr>
+        <tr>
+            <td>利用ログ</td>
+            <td>投稿日時、アクセス日時</td>
+            <td>サービス改善、不正利用の防止</td>
+        </tr>
+    </table>
+
+    <h3>3. 写真のメタデータについて</h3>
+    <p><strong>本サービスにアップロードされた写真は、EXIF情報（撮影日時、GPS位置情報等）が自動的に削除されます。</strong>これにより、写真に含まれる位置情報が意図せず公開されることを防いでいます。</p>
+
+    <h2>第3条（個人情報の利用目的）</h2>
+    <p>当方は、収集した個人情報を以下の目的で利用します。</p>
+    <ol>
+        <li>本サービスの提供、維持、保護及び改善のため</li>
+        <li>ユーザーのアカウント管理及び認証のため</li>
+        <li>ユーザーからのお問い合わせへの対応のため</li>
+        <li>利用規約違反行為への対応のため</li>
+        <li>本サービスの利用状況の分析及び改善のため</li>
+        <li>重要なお知らせ等、必要に応じた連絡のため</li>
+        <li>プッシュ通知の送信のため</li>
+        <li>その他、上記利用目的に付随する目的のため</li>
+    </ol>
+
+    <h2>第4条（個人情報の第三者提供）</h2>
+    <ol>
+        <li>当方は、以下の場合を除き、ユーザーの個人情報を第三者に提供しません。
+            <div class="indent">
+                ・ユーザーの同意がある場合<br>
+                ・法令に基づく場合<br>
+                ・人の生命、身体または財産の保護のために必要がある場合であって、本人の同意を得ることが困難である場合<br>
+                ・公衆衛生の向上または児童の健全な育成の推進のために特に必要がある場合であって、本人の同意を得ることが困難である場合<br>
+                ・国の機関もしくは地方公共団体またはその委託を受けた者が法令の定める事務を遂行することに対して協力する必要がある場合であって、本人の同意を得ることにより当該事務の遂行に支障を及ぼすおそれがある場合
+            </div>
+        </li>
+        <li>前項の規定にかかわらず、以下の場合には、当該情報の提供先は第三者に該当しないものとします。
+            <div class="indent">
+                ・当方が利用目的の達成に必要な範囲内において個人情報の取扱いの全部または一部を委託する場合<br>
+                ・事業の承継に伴って個人情報が提供される場合
+            </div>
+        </li>
+    </ol>
+
+    <h2>第5条（外部サービスの利用）</h2>
+    <p>本サービスは、以下の外部サービスを利用しています。これらのサービスにおける個人情報の取扱いについては、各サービスのプライバシーポリシーをご確認ください。</p>
+
+    <table>
+        <tr>
+            <th>サービス名</th>
+            <th>提供元</th>
+            <th>利用目的</th>
+            <th>プライバシーポリシー</th>
+        </tr>
+        <tr>
+            <td>Supabase</td>
+            <td>Supabase, Inc.</td>
+            <td>データベース、認証、ストレージ</td>
+            <td><a href="https://supabase.com/privacy" target="_blank">https://supabase.com/privacy</a></td>
+        </tr>
+        <tr>
+            <td>Google Sign-In</td>
+            <td>Google LLC</td>
+            <td>認証</td>
+            <td><a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></td>
+        </tr>
+        <tr>
+            <td>Sign in with Apple</td>
+            <td>Apple Inc.</td>
+            <td>認証</td>
+            <td><a href="https://www.apple.com/legal/privacy/" target="_blank">https://www.apple.com/legal/privacy/</a></td>
+        </tr>
+        <tr>
+            <td>Apple Push Notification Service</td>
+            <td>Apple Inc.</td>
+            <td>プッシュ通知</td>
+            <td><a href="https://www.apple.com/legal/privacy/" target="_blank">https://www.apple.com/legal/privacy/</a></td>
+        </tr>
+    </table>
+
+    <h3>データの保管場所</h3>
+    <p>ユーザーの個人情報は、Supabaseを通じて日本（東京リージョン）のクラウドサーバーに保管されます。</p>
+
+    <h2>第6条（個人情報の安全管理）</h2>
+    <p>当方は、個人情報の紛失、破壊、改ざん及び漏洩などのリスクに対し、個人情報の安全管理が図られるよう、以下の対策を講じます。</p>
+    <ol>
+        <li>個人情報へのアクセス制御及び権限管理</li>
+        <li>データの暗号化（通信時及び保存時）</li>
+        <li>不正アクセス対策</li>
+        <li>定期的なセキュリティ対策の見直し</li>
+    </ol>
+
+    <h2>第7条（アクセス権限）</h2>
+    <p>本サービスは、以下の端末機能へのアクセス許可を求める場合があります。</p>
+
+    <table>
+        <tr>
+            <th>権限</th>
+            <th>利用目的</th>
+            <th>必須/任意</th>
+        </tr>
+        <tr>
+            <td>位置情報</td>
+            <td>投稿時の位置情報取得、地図上での表示</td>
+            <td>必須（拒否した場合、本サービスの主要機能が利用できません）</td>
+        </tr>
+        <tr>
+            <td>カメラ</td>
+            <td>写真の撮影及び投稿</td>
+            <td>任意（拒否した場合、カメラ機能が利用できません）</td>
+        </tr>
+        <tr>
+            <td>写真ライブラリ</td>
+            <td>既存の写真の選択及び投稿</td>
+            <td>任意（拒否した場合、写真選択機能が利用できません）</td>
+        </tr>
+        <tr>
+            <td>プッシュ通知</td>
+            <td>フォロワーからの通知受信</td>
+            <td>任意（拒否した場合、通知が受信できません）</td>
+        </tr>
+    </table>
+
+    <p>これらの権限は、iOSの設定アプリから変更できます。</p>
+
+    <h2>第8条（Cookieその他の技術）</h2>
+    <p>本サービスは、ネイティブアプリケーションであり、Cookieを使用していません。また、広告配信やトラッキングのための技術も使用していません。</p>
+
+    <h2>第9条（個人情報の開示、訂正、削除等）</h2>
+    <ol>
+        <li><strong>開示請求</strong>: ユーザーは、当方に対し、自己の個人情報の開示を請求することができます。</li>
+        <li><strong>訂正・削除</strong>: ユーザーは、本サービスのアプリ内設定から、自己の個人情報を訂正または削除することができます。</li>
+        <li><strong>データのダウンロード</strong>: ユーザーは、自己の投稿データのダウンロードを当方に請求できます。当方は請求から30日以内を目途にデータを提供します。</li>
+        <li><strong>アカウント削除</strong>: アカウントを削除した場合、すべての個人情報及び投稿コンテンツは即座に完全に削除され、復旧できません。</li>
+    </ol>
+
+    <h2>第10条（個人情報の保有期間）</h2>
+    <table>
+        <tr>
+            <th>情報の種類</th>
+            <th>保有期間</th>
+        </tr>
+        <tr>
+            <td>アカウント情報</td>
+            <td>アカウント削除まで</td>
+        </tr>
+        <tr>
+            <td>投稿コンテンツ</td>
+            <td>アカウント削除まで、または投稿削除まで</td>
+        </tr>
+        <tr>
+            <td>利用ログ</td>
+            <td>アカウント削除まで</td>
+        </tr>
+    </table>
+
+    <p><strong>アカウント削除後の処理:</strong> アカウント削除を実行した場合、すべてのデータは即座に完全に削除されます。バックアップやアーカイブへのデータ保持は行いません。</p>
+
+    <h2>第11条（未成年者の個人情報）</h2>
+    <ol>
+        <li>本サービスは13歳以上の方を対象としており、13歳未満の方はご利用いただけません。</li>
+        <li>未成年者が本サービスを利用する場合は、親権者等の法定代理人の同意を得た上でご利用ください。</li>
+        <li><strong>未成年者の保護者の方へ:</strong> お子様が本サービスを利用する際は、位置情報の公開範囲や投稿内容について十分にご注意ください。特に、自宅や学校など居場所が特定できる情報の投稿は控えるようご指導ください。</li>
+    </ol>
+
+    <h2>第12条（位置情報の取扱いに関する特記事項）</h2>
+    <ol>
+        <li><strong>位置情報の公開範囲:</strong> 本サービスで投稿された位置情報は、投稿の公開設定に応じて他のユーザーに表示されます。</li>
+        <li><strong>位置情報の精度:</strong> 投稿時の位置情報は約30メートル単位で集約されますが、複数の投稿を組み合わせることで、より詳細な行動パターンが推測される可能性があります。</li>
+        <li><strong>リスクの認識:</strong> 位置情報を公開することにより、ユーザーの居場所や行動パターンが第三者に知られる可能性があります。自宅や学校など、居場所が特定される場所での投稿には十分ご注意ください。</li>
+        <li><strong>位置情報の削除:</strong> 投稿を削除することで、当該投稿に紐づく位置情報も削除されます。</li>
+    </ol>
+
+    <h2>第13条（プライバシーポリシーの変更）</h2>
+    <ol>
+        <li>当方は、必要に応じて本ポリシーを変更することがあります。</li>
+        <li>本ポリシーを変更する場合、変更後のプライバシーポリシーの効力発生日の30日前までに、本サービス上への掲示またはユーザーへのメール送信により通知します。</li>
+        <li>変更後のプライバシーポリシーは、効力発生日以降に本サービスを利用したユーザーに適用されます。</li>
+    </ol>
+
+    <h2>第14条（お問い合わせ窓口）</h2>
+    <p>本ポリシーに関するお問い合わせ、個人情報の開示・訂正・削除等のご請求は、以下までご連絡ください。</p>
+    
+    <div class="contact">
+        <p><strong>運営者:</strong> 米田成寿</p>
+        <p><strong>所在地:</strong> 神奈川県川崎市多摩区</p>
+        <p><strong>メールアドレス:</strong> seiji.lego@gmail.com</p>
+    </div>
+
+    <div class="end">
+        以上
+    </div>
+</body>
+</html>
